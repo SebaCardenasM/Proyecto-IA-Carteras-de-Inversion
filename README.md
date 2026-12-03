@@ -1,4 +1,4 @@
-# Avance 1 - Optimización de carteras con Algoritmos Genéticos
+# Optimización de carteras con Algoritmos Genéticos
 
 ## Ejecución
     pip install -r requirements.txt
