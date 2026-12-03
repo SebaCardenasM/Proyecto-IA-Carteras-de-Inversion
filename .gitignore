@@ -1,0 +1,27 @@
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Datos descargados en caché (se conserva la carpeta con .gitkeep)
+data/*
+!data/.gitkeep
+
+# Salidas, gráficos, logs y resultados generados al ejecutar (se conserva .gitkeep)
+outputs/*
+!outputs/.gitkeep
+
+# Logs y temporales de editor/SO
+*.log
+.DS_Store
+Thumbs.db
+~$*
+.vscode/
+.idea/
+.streamlit/secrets.toml
